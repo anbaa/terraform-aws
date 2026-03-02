@@ -19,7 +19,7 @@ variable "ami_id" {
 variable "instance_type" {
   description = "EC2 instance type"
   type        = string
-  default     = "t3.micro"
+  default     = "m5.large"
 }
 
 variable "vpc_id" {
